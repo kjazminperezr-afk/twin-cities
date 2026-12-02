@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+       <meta charset="UTF-8">
+       <meta name="viewport" content="width=device-width, initial-scale=1">
+       <title>Contact</title>
+       <link rel="stylesheet" href="css/styles.css">
+   </head>
+   <body>
+       <header>
+          <img src="media/rescue-logo_c.png"
+         alt="image of twin cities animal rescue logo"
+         width="200"
+         height="150">
+       </header>
+       <main>
+           <h1>Volunteer & Foster Interest Form</h1>
+                <h2><em>Join Our Pack!</em></h2>
+                    <p>Thank you for wanting to make a difference. Fill out this quick form.</p>
+           <form action="/test" method="post">
+               <fieldset>
+                   <legend>Contact Information</legend>
+                       <label> First Name:
+                           <input type="text" name="first_name" required>
+                       </label>
+                       <label> Last Name:
+                            <input type="text" name="last_name" required>
+                       </label>
+                       <label> Email:
+                           <input type="email" name="email" required>
+                       </label>
+                       <label for="phone">Phone Number (123-456-7890):</label>
+                           <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" title="Enter phone as 123-456-7890" required>
+               </fieldset>
+               <fieldset>
+                   <p>Preferred Contact Method</p>
+                       <label>
+                           <input type="radio" name="contactMethod" value="email"> Email
+                       </label>
+                       <label>
+                           <input type="radio" name="contactMethod" value="phone"> Phone
+                       </label>
+                       <label>
+                           <input type="radio" name="contactMethod" value="text"> Text
+                       </label>
+                   <p>Reason of Interest</p>
+                       <label>
+                           <input type="checkbox" name="topics" value="Volunteer"> Volunteer
+                       </label>
+                       <label>
+                           <input type="checkbox" name="topics" value="Foster Care"> Foster Care
+                       </label>
+                       <label>
+                           <input type="checkbox" name="topics" value="Adoption"> Adoption
+                       </label>
+                       <br>
+                       <label for="referral">How did you hear about us?</label><br>
+                        <select id="referral" name="referral">
+                            <option value="socialMedia">Social Media</option>
+                            <option value="friend">Friend</option>
+                            <option value="event">Event</option>
+                            <option value="other">Other</option>
+                        </select>
+               </fieldset>
+               <fieldset>
+                    <label for="message">Additional Comments:</label>
+                            <textarea id="message" name="message" rows="5" cols="40"></textarea>
+               </fieldset>
+               <button type="submit">Submit</button>
+            </form>
+                <h2>Service Areas</h2>
+                <h3><em>Where We Operate</em></h3>
+                    <p>We are proud to serve the Twin Cities area, including Minneapolis, St. Paul, and surrounding suburbs. Our reach extends to neighboring communities, ensuring that animals in need receive the care and attention they deserve.</p>
+                        <ul>
+                            <li><strong>Minneapolis:</strong> Downtown, Uptown, Northeast, South Minneapolis</li>
+                            <li><strong>St. Paul:</strong> Downtown, West Side, East Side</li>
+                            <li><strong>Suburbs:</strong> Edina, Bloomington, St. Louis Park, Roseville</li>
+                        </ul>
+               <aside>
+                   <h3><em>Note:</em></h3>
+                        <p><em>If you live outside these areas, please contact us! We partner with other rescues to help animals in need.</em></p>
+               </aside>
+           <h2>Office Hours</h2>
+           <h3><em>Drop By or Reach Out</em></h3>
+                <p>Our animals are cared for <strong>24/7</strong> by our dedicated staff and volunteers. The administrative team is available during the hours below for application processing, donations, and inquiries.</p>
+                   <ul>
+                        <li><strong>Monday-Friday:</strong> 9:00 AM - 5:00 PM</li>
+                        <li><strong>Saturday:</strong> 10:00 AM - 2:00 PM</li>
+                        <li><strong>Sunday:</strong> Closed</li>
+                   </ul>
+        </main>
+        <footer>
+            <nav aria-label="Primary Navigation">
+                <a href ="index.html" class="button-link">Home</a>
+                <a href="about.html" class="button-link">About</a>
+                <a href="services.html" class="button-link">Services</a>
+                <a href="contact.html" class="button-link">Contact</a>
+            </nav>
+                <p>&copy; 2026 Twin Cities Animal Rescue</p>
+        </footer>
+   </body>
+</html>
